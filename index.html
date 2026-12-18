@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#148bc0">
+  <title>AeroWave — Portfolio de Yanisse</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="desktop" id="desktop" aria-label="Bureau AeroWave">
+<nav class="shortcuts" aria-label="Raccourcis"><button data-open="welcome" title="Mon profil" aria-label="Mon profil"><i class="ico welcome" aria-hidden="true">👤</i><span>Mon profil</span></button><button data-open="projects" title="Mes projets" aria-label="Mes projets"><i class="ico projects" aria-hidden="true">📂</i><span>Mes projets</span></button><button data-open="skills" title="Compétences" aria-label="Compétences"><i class="ico skills" aria-hidden="true">🛠️</i><span>Compétences</span></button><button data-open="resume" title="Mon CV" aria-label="Mon CV"><i class="ico resume" aria-hidden="true">📄</i><span>Mon CV</span></button><button data-open="settings" title="Paramètres" aria-label="Paramètres"><i class="ico settings" aria-hidden="true">⚙️</i><span>Paramètres</span></button></nav><aside class="clock"><time id="widgetTime"></time><div id="widgetDate"></div></aside><section class="window welcome-window" id="welcome" aria-label="Mon profil" >
+<header class="window-bar"><span><i class="ico welcome" aria-hidden="true">👤</i> Mon profil</span>
+<div class="window-actions"><button data-minimize="welcome" aria-label="Réduire Mon profil">−</button><button data-close="welcome" class="close" aria-label="Fermer Mon profil">×</button></div></header>
+<div class="panel">
+<div class="cover"><div class="bubble"><i></i><b></b></div></div>
+<div class="intro">
+<h1>Salut, moi c’est Yanisse !</h1>
+<strong>Développeur web et web mobile en formation</strong>
+<p>Je suis en formation à l’ADRAR, près de Toulouse. En ce moment, je travaille sur des interfaces avec Figma et CSS, et sur la partie serveur avec PHP et SQL.</p>
+<div class="actions"><button class="primary" data-open="projects">Voir mes projets</button><button class="glass-button" data-open="resume">Consulter mon CV</button></div>
+<div class="contact" hidden></div></div></div></section><section class="window projects-window" id="projects" aria-label="Mes projets" hidden>
+<header class="window-bar"><span><i class="ico projects" aria-hidden="true">📂</i> Mes projets</span>
+<div class="window-actions"><button data-minimize="projects" aria-label="Réduire Mes projets">−</button><button data-close="projects" class="close" aria-label="Fermer Mes projets">×</button></div></header>
+<div class="panel"><article><h2>Mes projets</h2>
+<details open><summary>AeroWave</summary>
+<p>J’aime les interfaces des années 2000, surtout le style Frutiger Aero. C’est de là que vient l’idée de présenter mes projets dans un bureau où chaque rubrique a sa propre fenêtre.</p>
+<p class="tech">HTML · CSS · JavaScript</p>
+<button class="glass-button" data-open="notes">Tester le bloc-notes</button> <button class="glass-button" data-open="settings">Changer le thème</button></details>
+<details><summary>Pellicule <span class="production"><span aria-hidden="true">⚠️</span> En production</span></summary><p>Pour préparer ce site, j’ai dessiné les parcours des utilisateurs et modélisé les relations entre les données. J’ai ensuite organisé le code PHP autour du modèle MVC pour séparer l’affichage et les traitements.</p><p class="tech">PHP · SQL · UML · MVC</p></details>
+</article></div></section><section class="window skills-window" id="skills" aria-label="Compétences" hidden>
+<header class="window-bar"><span><i class="ico skills" aria-hidden="true">🛠️</i> Compétences</span>
+<div class="window-actions"><button data-minimize="skills" aria-label="Réduire Compétences">−</button><button data-close="skills" class="close" aria-label="Fermer Compétences">×</button></div></header>
+<div class="panel"><article><h2>Compétences</h2><h3>Interfaces web</h3><p>HTML, CSS, Flexbox, Grid et bases de JavaScript.</p>
+<h3>Développement côté serveur</h3><p>PHP, SQL, PDO, programmation orientée objet et architecture MVC.</p>
+<h3>Conception et outils</h3><p>Figma, UML, Git, GitHub et notions de Docker.</p>
+<h3>Création visuelle</h3><p>Photoshop, Premiere Pro et After Effects.</p><button class="glass-button" data-open="projects">Explorer mes projets</button></article></div></section><section class="window resume-window" id="resume" aria-label="Mon CV" hidden>
+<header class="window-bar"><span><i class="ico resume" aria-hidden="true">📄</i> Mon CV</span>
+<div class="window-actions"><button data-minimize="resume" aria-label="Réduire Mon CV">−</button><button data-close="resume" class="close" aria-label="Fermer Mon CV">×</button></div></header>
+<div class="panel"><article><h2>Yanisse</h2><strong>Développeur web et web mobile en formation</strong>
+<p>Toulouse, France · Français et anglais (C2)</p><div class="contact" hidden></div>
+<h3>Formation</h3><p>ADRAR, Ramonville-Saint-Agne<br>Développeur web et web mobile · 2026–2027</p>
+<h3>Projet professionnel</h3><p>Je souhaite poursuivre mes études en informatique et me spécialiser en ingénierie logicielle. La sécurité des applications et le DevSecOps m’intéressent particulièrement.</p>
+<h3>Projets</h3><p>AeroWave · Bureau interactif en JavaScript<br>Pellicule <span class="production"><span aria-hidden="true">⚠️</span> En production</span> · Conception d’un site en PHP et SQL</p><h3>Interfaces web</h3><p>HTML, CSS, Flexbox, Grid et bases de JavaScript.</p>
+<h3>Développement côté serveur</h3><p>PHP, SQL, PDO, programmation orientée objet et architecture MVC.</p>
+<h3>Conception et outils</h3><p>Figma, UML, Git, GitHub et notions de Docker.</p>
+<h3>Création visuelle</h3><p>Photoshop, Premiere Pro et After Effects.</p><button id="print" class="primary">Imprimer ou enregistrer en PDF</button></article></div></section>    <section class="window notes-window" id="notes" aria-label="Bloc-notes" hidden>
+      <header class="window-bar">
+        <span><span class="mini-icon yellow">▤</span> Bloc-notes</span>
+        <div class="window-actions"><button data-minimize="notes" aria-label="Réduire le bloc-notes">−</button><button data-close="notes" aria-label="Fermer le bloc-notes" class="close">×</button></div>
+      </header>
+      <div class="paper-content">
+        <h2>Mes notes</h2>
+        <textarea id="noteText" aria-label="Mes notes" placeholder="Écris quelque chose ici..."></textarea>
+        <div class="note-actions"><span id="saveStatus" aria-live="polite">Sauvegarde automatique</span><button class="glass-button" id="clearNote">Effacer</button></div>
+      </div>
+    </section>
+
+    <section class="window calculator-window" id="calculator" aria-label="Calculatrice" hidden>
+      <header class="window-bar">
+        <span><span class="mini-icon blue">÷</span> Calculatrice</span>
+        <div class="window-actions"><button data-minimize="calculator" aria-label="Réduire la calculatrice">−</button><button data-close="calculator" aria-label="Fermer la calculatrice" class="close">×</button></div>
+      </header>
+      <div class="calculator-content">
+        <div class="calculator-display" id="calcDisplay" aria-live="polite">0</div>
+        <div class="calculator-grid" id="calcKeys">
+          <button data-key="clear">C</button><button data-key="back">⌫</button><button data-key="%">%</button><button data-key="/" class="operator">÷</button>
+          <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><button data-key="*" class="operator">×</button>
+          <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button data-key="-" class="operator">−</button>
+          <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button data-key="+" class="operator">+</button>
+          <button data-key="0" class="zero">0</button><button data-key=".">.</button><button data-key="=" class="equals">=</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="window settings-window" id="settings" aria-label="Paramètres" hidden>
+      <header class="window-bar">
+        <span><span class="mini-icon green">⚙</span> Paramètres</span>
+        <div class="window-actions"><button data-minimize="settings" aria-label="Réduire les paramètres">−</button><button data-close="settings" aria-label="Fermer les paramètres" class="close">×</button></div>
+      </header>
+      <div class="settings-content">
+        <h2>Personnalisation</h2>
+        <p>Thème du bureau</p>
+        <div class="themes">
+          <button data-theme="aqua" class="theme aqua-theme"><span></span>Aqua</button>
+          <button data-theme="mint" class="theme mint-theme"><span></span>Menthe</button>
+          <button data-theme="dusk" class="theme dusk-theme"><span></span>Crépuscule</button>
+        </div>
+        <button id="resetTheme" class="glass-button">Rétablir le thème par défaut</button>
+      </div>
+    </section>
+
+<nav class="start-menu" id="startMenu" aria-label="Applications" hidden><div class="start-header"><strong>AeroWave</strong></div><button data-open="welcome" title="Mon profil" aria-label="Mon profil"><i class="ico welcome" aria-hidden="true">👤</i><span>Mon profil</span></button><button data-open="projects" title="Mes projets" aria-label="Mes projets"><i class="ico projects" aria-hidden="true">📂</i><span>Mes projets</span></button><button data-open="skills" title="Compétences" aria-label="Compétences"><i class="ico skills" aria-hidden="true">🛠️</i><span>Compétences</span></button><button data-open="resume" title="Mon CV" aria-label="Mon CV"><i class="ico resume" aria-hidden="true">📄</i><span>Mon CV</span></button><button data-open="notes" title="Bloc-notes" aria-label="Bloc-notes"><i class="ico notes" aria-hidden="true">📝</i><span>Bloc-notes</span></button><button data-open="calculator" title="Calculatrice" aria-label="Calculatrice"><i class="ico calculator" aria-hidden="true">🧮</i><span>Calculatrice</span></button><button data-open="settings" title="Paramètres" aria-label="Paramètres"><i class="ico settings" aria-hidden="true">⚙️</i><span>Paramètres</span></button></nav><footer class="taskbar"><button id="startButton" class="start-button" aria-expanded="false" aria-controls="startMenu" aria-label="Applications"><i class="orb">≈</i><strong>AeroWave</strong></button><div class="task-apps"><button data-toggle="welcome" title="Mon profil" aria-label="Mon profil"><i class="ico welcome" aria-hidden="true">👤</i><span>Mon profil</span></button><button data-toggle="projects" title="Mes projets" aria-label="Mes projets"><i class="ico projects" aria-hidden="true">📂</i><span>Mes projets</span></button><button data-toggle="skills" title="Compétences" aria-label="Compétences"><i class="ico skills" aria-hidden="true">🛠️</i><span>Compétences</span></button><button data-toggle="resume" title="Mon CV" aria-label="Mon CV"><i class="ico resume" aria-hidden="true">📄</i><span>Mon CV</span></button><button data-toggle="notes" title="Bloc-notes" aria-label="Bloc-notes"><i class="ico notes" aria-hidden="true">📝</i><span>Bloc-notes</span></button><button data-toggle="calculator" title="Calculatrice" aria-label="Calculatrice"><i class="ico calculator" aria-hidden="true">🧮</i><span>Calculatrice</span></button><button data-toggle="settings" title="Paramètres" aria-label="Paramètres"><i class="ico settings" aria-hidden="true">⚙️</i><span>Paramètres</span></button></div><time id="taskTime"></time></footer></main></body></html>
