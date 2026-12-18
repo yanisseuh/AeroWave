@@ -1,14 +1,12 @@
 # AeroWave — Portfolio de Yanisse
 
-Mon Portfolio reprend  un peu les codes des bureaux des années 2000 (inspi Windows 7). J’aime le côté lumineux, un peu liquide(Inspi: Liquid Glass d'IOS) et très coloré du style Frutiger Aero, les fonds d’écran un peu irréels et les fenêtres en verre.
+Mon portfolio reprend les codes des bureaux des années 2000. J’aime le côté lumineux du Frutiger Aero, les fonds d’écran un peu irréels et les fenêtres en verre.
 
-Je suis en formation de développeur web et web mobile.
-
-Dans **Mes projets**, je présente aussi **Pellicule** (⚠️ En production), un site en HTML, CSS, PHP et MySQL.
+Je suis en formation de développeur web et web mobile à l’ADRAR, près de Toulouse. Dans **Mes projets**, je présente aussi **Pellicule** (⚠️ En production), un site en PHP et SQL.
 
 ## Lancer le projet
 
-Ouvrir `index.html` dans un navigateur. Aucun serveur ni installation nécessaire pour l'utiliser.
+Ouvrir `index.html` dans un navigateur. Aucun serveur ni installation nécessaire.
 
 ## Fonctionnement
 
