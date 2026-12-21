@@ -2,7 +2,7 @@
 
 Mon portfolio reprend les codes des bureaux des années 2000. J’aime le côté lumineux du Frutiger Aero, les fonds d’écran un peu irréels et les fenêtres en verre.
 
-Je suis en formation de développeur web et web mobile à l’ADRAR, près de Toulouse. Dans **Mes projets**, je présente aussi [FrameLog](framelog/index.html), mon journal de benchmarks PC, et **Pellicule** (⚠️ En production), un site en PHP et SQL.
+Je suis en formation de développeur web et web mobile à l’ADRAR, près de Toulouse. Dans **Mes projets**, je présente aussi [FrameLog](framelog/index.html), mon journal de benchmarks PC, et [Pellicule](https://pellicule-gamma.vercel.app/), ma bibliothèque de films et séries. La [version Docker avec comptes](https://github.com/yanisseuh/Pellicule-V1/tree/feature/comptes-et-bibliotheque) utilise PHP et MySQL.
 
 ## Lancer le projet
 

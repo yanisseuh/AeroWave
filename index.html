@@ -83,10 +83,18 @@
               <p><a class="primary" href="framelog/index.html" target="_blank" rel="noopener noreferrer" aria-label="Essayer FrameLog dans un nouvel onglet">Essayer FrameLog ↗</a></p>
             </details>
             <details name="project" id="pellicule">
-              <summary>Pellicule <span class="production"><span aria-hidden="true">⚠️</span> En production</span></summary>
-              <p>C’est sur ce site que je mets en pratique ce que j’apprends en PHP. Avant de coder une page, je dessine le parcours de l’utilisateur et je repère les données dont elle a besoin.</p>
-              <p>Je travaille avec le modèle MVC. Le contrôleur reçoit la demande, le modèle récupère les données en SQL et la vue les affiche.</p>
-              <p class="tech">PHP · SQL · UML · MVC</p>
+              <summary>Pellicule</summary>
+              <p>Pour garder une trace des films que j’ai vus et des séries à reprendre, j’ai créé Pellicule. Je peux chercher un titre sur TMDB, le noter sur cinq et le ranger dans une playlist.</p>
+              <a class="film-preview" href="assets/pellicule.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="assets/pellicule.jpg" loading="lazy" alt="Fiche de Severance dans Pellicule">
+                <span>Voir la fiche complète ↗</span>
+              </a>
+              <p>La démo garde tes listes dans ton navigateur. Dans la version Docker, chaque compte retrouve sa bibliothèque sur MySQL. Si deux onglets modifient la même liste, le serveur vérifie sa version avant d’enregistrer pour éviter de perdre une modification.</p>
+              <p class="tech">JavaScript · PHP MVC · PDO · MySQL · Docker · API TMDB</p>
+              <p class="film-links">
+                <a class="primary" href="https://pellicule-gamma.vercel.app/" target="_blank" rel="noopener noreferrer">Essayer en invité ↗</a>
+                <a href="https://github.com/yanisseuh/Pellicule-V1/tree/feature/comptes-et-bibliotheque" target="_blank" rel="noopener noreferrer">Code et installation ↗</a>
+              </p>
             </details>
           </article>
         </div>
@@ -106,9 +114,9 @@
             <h3>Intégration web</h3>
             <p>Je pars d’une maquette Figma et j’utilise Flexbox ou Grid pour adapter la mise en page aux différentes tailles d’écran. Avec JavaScript, j’apprends à gérer les interactions et le stockage local.</p>
             <h3>PHP et bases de données</h3>
-            <p>Je modélise les données avant d’écrire les requêtes SQL. Sur Pellicule, je travaille avec PHP, PDO et une architecture MVC.</p>
+            <p>Je modélise les données avant d’écrire les requêtes SQL. Pour Pellicule, j’utilise des sessions PHP pour identifier chaque utilisateur et des requêtes préparées avec PDO pour enregistrer ses titres.</p>
             <h3>Outils</h3>
-            <p>Git et GitHub pour suivre les modifications, UML pour représenter les parcours et les données. Je découvre aussi Docker.</p>
+            <p>Git et GitHub pour suivre les modifications, UML pour représenter les parcours et les données. Avec Docker Compose, je lance Apache, PHP et MySQL pour développer et tester Pellicule.</p>
             <h3>Image et vidéo</h3>
             <p>Photoshop, Premiere Pro et After Effects.</p>
             <button class="glass-button" data-open="projects">Explorer mes projets</button>
@@ -141,7 +149,7 @@
             <h3>Ce que je recherche</h3>
             <p>Je cherche un stage à Toulouse pour travailler sur une application web en équipe, de l’interface aux requêtes SQL. À terme, j’aimerais approfondir la sécurité des applications.</p>
             <h3>Projets</h3>
-            <p><a href="#aerowave">AeroWave</a> · Bureau interactif en JavaScript<br><a href="#framelog">FrameLog</a> · Comparateur de performances en jeu, PHP et JavaScript<br><a href="#pellicule">Pellicule</a> <span class="production"><span aria-hidden="true">⚠️</span> En production</span> · Conception d’un site en PHP et SQL</p>
+            <p><a href="#aerowave">AeroWave</a> · Bureau interactif en JavaScript<br><a href="#framelog">FrameLog</a> · Comparateur de performances en jeu, PHP et JavaScript<br><a href="#pellicule">Pellicule</a> · Bibliothèque de films et séries avec comptes utilisateurs, PHP, MySQL et API TMDB</p>
             <h3>Interfaces web</h3>
             <p>HTML, CSS (Flexbox et Grid) et bases de JavaScript.</p>
             <h3>Développement côté serveur</h3>
